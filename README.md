@@ -6,6 +6,8 @@
 
 ---
 
+**🌐 在线预览：<https://tianchengyang0310-lgtm.github.io/dihua-dihuan-review/>**
+
 ## 一、这个仓库里有什么
 
 | 课程 | 课件 Markdown | 复习讲义 | 概念卡 | 页数 |
@@ -116,6 +118,20 @@ python tools/build_vault_graph.py ~/Documents/Obsidian\ Vault
 
 ---
 
-## 九、致谢
+## 九、在线预览与自动部署
+
+- 站点地址：<https://tianchengyang0310-lgtm.github.io/dihua-dihuan-review/>
+- 源文件：`docs/`（`index.html` 首页 + `geochemistry.html` + `envgeo.html` + `figs-*/`），GitHub Pages 直接从 `main` 分支的 `/docs` 目录发布，`.nojekyll` 关闭 Jekyll 处理。
+- 页面特点：左侧**侧边目录**（自动从标题生成）、表格/公式/图注完整、**不依赖任何 CDN**（内联 CSS，可离线打开）。
+- 讲义更新后重建站点：
+
+```bash
+bash tools/build_site.sh      # 重新渲染两份讲义
+git add -A && git commit -m "site: 更新讲义" && git push
+```
+
+---
+
+## 十、致谢
 
 方法来自一次完整的两门课复习整理实践：先解决"课件是图片、搜不到也改不了"，再解决"复习要能对着 PPT 看"，最后解决"知识要能连成网"。
