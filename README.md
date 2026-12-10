@@ -13,6 +13,10 @@
   —— 27 份课件、2,769 页，每页 = **原幻灯片截图** + 可展开的 OCR 文字层；支持跨页搜索、键盘 ←/→ 翻页、一键隐藏文字。
   图片为 1100 px 宽 WebP（约 176 MB），保留了原版式，比纯 OCR 文字好读得多（尤其是"整页是论文截图"的页）。
 
+
+- **对照学习（推荐）**：<https://tianchengyang0310-lgtm.github.io/dihua-dihuan-review/study-geochemistry.html> / <https://tianchengyang0310-lgtm.github.io/dihua-dihuan-review/study-envgeo.html>
+  —— **左边课件原页、右边讲义讲解**，往下滚左边自动翻到对应页；也可点页码自己翻、用 ←/→ 键、直达 `#p35`。
+
 ## 一、这个仓库里有什么
 
 | 课程 | 课件 Markdown | 复习讲义 | 概念卡 | 页数 |
@@ -132,6 +136,7 @@ python tools/build_vault_graph.py ~/Documents/Obsidian\ Vault
 
 ```bash
 bash tools/build_site.sh                       # 重新渲染两份讲义
+python tools/build_study.py .                   # 重新生成「对照学习」双栏页
 python tools/build_deck_viewer.py .             # 重新生成 27 份课件阅读页 + 逐页图片
 git add -A && git commit -m "site: 更新" && git push
 ```
