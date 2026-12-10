@@ -1,0 +1,8 @@
+# 由脚本重新生成的中间产物
+assets/
+.cache/
+*.tmp
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
